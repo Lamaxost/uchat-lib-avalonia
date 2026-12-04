@@ -11,11 +11,13 @@ Files are kept as they are inside each package, in `<PackageId>/<version>/` fold
 | Avalonia.Themes.Fluent | 11.3.23 | MIT |
 | Avalonia.Skia | 11.3.23 | MIT |
 | Avalonia.Win32 | 11.3.23 | MIT |
-| Avalonia.Angle.Windows.Natives | 2.1.25547.20250602 | MIT (LICENSE file) |
+| Avalonia.Angle.Windows.Natives | 2.1.25547.20250602 | BSD-3-Clause |
 | MicroCom.Runtime | 0.11.0 | MIT |
 | SkiaSharp | 2.88.9 | MIT |
 | SkiaSharp.NativeAssets.Win32 | 2.88.9 | MIT |
 | HarfBuzzSharp | 8.3.1.1 | MIT |
 | HarfBuzzSharp.NativeAssets.Win32 | 8.3.1.1 | MIT |
+
+Not included on purpose: Avalonia.Fonts.Inter (the app uses the system font), Avalonia.Native, Avalonia.X11, Avalonia.FreeDesktop and all macOS/Linux native files (the app runs on Windows only), Avalonia.Remote.Protocol and Avalonia.DesignerSupport (only needed by the XAML previewer).
 
 Source: https://www.nuget.org

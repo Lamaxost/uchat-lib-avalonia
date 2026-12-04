@@ -1,0 +1,4 @@
+The files in this repository are not ours. They are copied unchanged from NuGet packages.
+
+Every package folder (<PackageId>/<version>/) has the license of that package (LICENSE, LICENSE.txt and notice files).
+The package list with versions and licenses is in README.md.
